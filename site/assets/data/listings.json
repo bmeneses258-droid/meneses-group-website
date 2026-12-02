@@ -1,9 +1,9 @@
 {
   "source": "https://thebeverlyhillsestates.com/agents/brandon-meneses/",
-  "generated_at": "2026-12-01T02:00:31.890910+00:00",
+  "generated_at": "2026-12-02T02:26:07.757909+00:00",
   "counts": {
     "active": 5,
-    "sold": 25,
+    "sold": 26,
     "leased": 9
   },
   "listings": [
@@ -144,6 +144,21 @@
     },
     {
       "status": "sold",
+      "address": "2635 Carman Crest Dr",
+      "city": "Los Angeles, California 90068",
+      "price_text": "SOLD $4,250,000",
+      "price_value": 4250000,
+      "represented": "REPRESENTED: Buyer",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "source_url": "https://thebeverlyhillsestates.com/listing/2635-carman-crest-dr/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/12/01183833/25604409_2635CarmanCrestDr_1.jpg",
+      "agent": "Brandon Meneses",
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "sold",
       "address": "5007 Arundel Dr",
       "city": "Woodland Hills, California",
       "price_text": "SOLD $3,275,000",
@@ -229,21 +244,6 @@
       "sqft": null,
       "source_url": "https://thebeverlyhillsestates.com/listing/1016-oakwood-ave/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2025/02/10023445/IMG_1265-HDR-Edit.jpg",
-      "agent": "Brandon Meneses",
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "sold",
-      "address": "1133  N Clark St",
-      "city": "West Hollywood, California 90069",
-      "price_text": "SOLD $1,700,000",
-      "price_value": 1700000,
-      "represented": "REPRESENTED: Seller",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "source_url": "https://thebeverlyhillsestates.com/listing/1133-n-clark-st-303/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2024/11/untitled-272-HDR.jpg",
       "agent": "Brandon Meneses",
       "brokerage": "The Beverly Hills Estates"
     },
@@ -364,6 +364,21 @@
       "sqft": null,
       "source_url": "https://thebeverlyhillsestates.com/listing/1825-pandora-ave-104-clone/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2023/06/1825-pandora-ave-104-8.jpg",
+      "agent": "Brandon Meneses",
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "sold",
+      "address": "1133  N Clark St",
+      "city": "West Hollywood, California 90069",
+      "price_text": "SOLD $1,700,000",
+      "price_value": 1700000,
+      "represented": "REPRESENTED: Seller",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "source_url": "https://thebeverlyhillsestates.com/listing/1133-n-clark-st-303/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2024/11/untitled-272-HDR.jpg",
       "agent": "Brandon Meneses",
       "brokerage": "The Beverly Hills Estates"
     },
