@@ -1,8 +1,8 @@
 {
   "source": "https://thebeverlyhillsestates.com/properties/",
-  "generated_at": "2026-12-06T20:30:31.666958+00:00",
+  "generated_at": "2026-12-08T01:59:31.412561+00:00",
   "counts": {
-    "active": 86
+    "active": 87
   },
   "listings": [
     {
@@ -517,21 +517,6 @@
     },
     {
       "status": "active",
-      "address": "27715 Pacific Coast Hwy",
-      "city": "Malibu, California 90265",
-      "price_text": "$45,000,000",
-      "price_value": 45000000,
-      "represented": null,
-      "beds": 6,
-      "baths": 8,
-      "sqft": 11000,
-      "source_url": "https://thebeverlyhillsestates.com/listing/27715-pacific-coast-hwy/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/09/17005054/26102433_2f047b98-23a8-449e-a3e8-76401e5c38e2.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "6853 Rancho Valencia Road",
       "city": "Rancho Santa Fe, California 92067",
       "price_text": "$45,000,000",
@@ -542,6 +527,21 @@
       "sqft": 29812,
       "source_url": "https://thebeverlyhillsestates.com/listing/6853-rancho-valencia-road/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/07/14045107/02_Amor-Estate-Day-1024x683.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "27715 Pacific Coast Hwy",
+      "city": "Malibu, California 90265",
+      "price_text": "$45,000,000",
+      "price_value": 45000000,
+      "represented": null,
+      "beds": 6,
+      "baths": 8,
+      "sqft": 11000,
+      "source_url": "https://thebeverlyhillsestates.com/listing/27715-pacific-coast-hwy/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/09/17005054/26102433_2f047b98-23a8-449e-a3e8-76401e5c38e2.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -667,21 +667,6 @@
     },
     {
       "status": "active",
-      "address": "807 Cinthia St",
-      "city": "Beverly Hills, California 90210",
-      "price_text": "$36,500,000",
-      "price_value": 36500000,
-      "represented": null,
-      "beds": 7,
-      "baths": 8,
-      "sqft": 13300,
-      "source_url": "https://thebeverlyhillsestates.com/listing/807-cinthia-st-2/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/10/20014756/46-1024x640.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "12770 S Bristol Cir",
       "city": "Los Angeles, California 90049",
       "price_text": "$36,500,000",
@@ -692,6 +677,21 @@
       "sqft": 11800,
       "source_url": "https://thebeverlyhillsestates.com/listing/12770-s-bristol-cir/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2025/03/007_Bristol-12770-v2025_by-mrbarcelo-1024x682.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "807 Cinthia St",
+      "city": "Beverly Hills, California 90210",
+      "price_text": "$36,500,000",
+      "price_value": 36500000,
+      "represented": null,
+      "beds": 7,
+      "baths": 8,
+      "sqft": 13300,
+      "source_url": "https://thebeverlyhillsestates.com/listing/807-cinthia-st-2/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/10/20014756/46-1024x640.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -1012,21 +1012,6 @@
     },
     {
       "status": "active",
-      "address": "164 N Bristol Ave",
-      "city": "Brentwood, California 90049",
-      "price_text": "$27,500,000",
-      "price_value": 27500000,
-      "represented": null,
-      "beds": 6,
-      "baths": 9,
-      "sqft": 9071,
-      "source_url": "https://thebeverlyhillsestates.com/listing/164-n-bristol-ave/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2025/07/164_NBristolAve_51-1024x683.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "305 Trousdale Pl",
       "city": "Beverly Hills, California 90210",
       "price_text": "$27,500,000",
@@ -1042,6 +1027,21 @@
     },
     {
       "status": "active",
+      "address": "164 N Bristol Ave",
+      "city": "Brentwood, California 90049",
+      "price_text": "$27,500,000",
+      "price_value": 27500000,
+      "represented": null,
+      "beds": 6,
+      "baths": 9,
+      "sqft": 9071,
+      "source_url": "https://thebeverlyhillsestates.com/listing/164-n-bristol-ave/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2025/07/164_NBristolAve_51-1024x683.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
       "address": "17 Channel Pond Ct",
       "city": "Southampton, New York 11968",
       "price_text": "$27,495,000",
@@ -1052,6 +1052,21 @@
       "sqft": 16500,
       "source_url": "https://thebeverlyhillsestates.com/listing/17-channel-pond-ct/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2023/10/17-Channel-Pond-Ct-1-1024x684.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "500 Bel Air Rd",
+      "city": "Los Angeles, California 90077",
+      "price_text": "$26,000,000",
+      "price_value": 26000000,
+      "represented": null,
+      "beds": 8,
+      "baths": 15,
+      "sqft": 15063,
+      "source_url": "https://thebeverlyhillsestates.com/listing/500-bel-air-rd/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/12/07191503/1-HIGH-RES-4-1024x683.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -1147,21 +1162,6 @@
     },
     {
       "status": "active",
-      "address": "499 Halvern Dr",
-      "city": "Los Angeles, California 90049",
-      "price_text": "$23,995,000",
-      "price_value": 23995000,
-      "represented": null,
-      "beds": 8,
-      "baths": 16,
-      "sqft": 12500,
-      "source_url": "https://thebeverlyhillsestates.com/listing/499-halvern-dr-2/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/07/15050819/499HalvernDr_Day-1-1024x696.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "720  N Roxbury Dr",
       "city": "Beverly Hills, California 90210",
       "price_text": "$23,995,000",
@@ -1172,6 +1172,21 @@
       "sqft": 8220,
       "source_url": "https://thebeverlyhillsestates.com/listing/720-n-roxbury-dr-2/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/11/20234933/5P5A7693-Edit-1024x683.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "499 Halvern Dr",
+      "city": "Los Angeles, California 90049",
+      "price_text": "$23,995,000",
+      "price_value": 23995000,
+      "represented": null,
+      "beds": 8,
+      "baths": 16,
+      "sqft": 12500,
+      "source_url": "https://thebeverlyhillsestates.com/listing/499-halvern-dr-2/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/07/15050819/499HalvernDr_Day-1-1024x696.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -1237,21 +1252,6 @@
     },
     {
       "status": "active",
-      "address": "715 N Beverly Dr N Beverly Dr",
-      "city": "Beverly Hills, California 90210",
-      "price_text": "$21,500,000",
-      "price_value": 21500000,
-      "represented": null,
-      "beds": 6,
-      "baths": 6,
-      "sqft": 7511,
-      "source_url": "https://thebeverlyhillsestates.com/listing/715-n-beverly-dr/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/09/22032143/715_NBeverlyDrive_13-1024x683.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "400 Amalfi Drive",
       "city": "Pacific Palisades, California 90272",
       "price_text": "$21,500,000",
@@ -1262,6 +1262,21 @@
       "sqft": 7796,
       "source_url": "https://thebeverlyhillsestates.com/listing/400-amalfi-drive/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/10/12195528/01_RD_Palevsky_0550_F-1024x683.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "715 N Beverly Dr N Beverly Dr",
+      "city": "Beverly Hills, California 90210",
+      "price_text": "$21,500,000",
+      "price_value": 21500000,
+      "represented": null,
+      "beds": 6,
+      "baths": 6,
+      "sqft": 7511,
+      "source_url": "https://thebeverlyhillsestates.com/listing/715-n-beverly-dr/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/09/22032143/715_NBeverlyDrive_13-1024x683.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
