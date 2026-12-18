@@ -1,8 +1,8 @@
 {
   "source": "https://thebeverlyhillsestates.com/properties/",
-  "generated_at": "2026-12-17T13:01:48.416147+00:00",
+  "generated_at": "2026-12-18T12:44:00.292799+00:00",
   "counts": {
-    "active": 87
+    "active": 86
   },
   "listings": [
     {
@@ -847,21 +847,6 @@
     },
     {
       "status": "active",
-      "address": "3405 Fryman Rd",
-      "city": "Studio City, California 91604",
-      "price_text": "$29,995,000",
-      "price_value": 29995000,
-      "represented": null,
-      "beds": 7,
-      "baths": 11,
-      "sqft": 17627,
-      "source_url": "https://thebeverlyhillsestates.com/listing/3405-fryman-rd/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/04/25045517/59_3405FrymanRoad145-1024x682.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "1309 Davies Dr",
       "city": "Beverly Hills, California 90210",
       "price_text": "$29,995,000",
@@ -872,6 +857,21 @@
       "sqft": 11000,
       "source_url": "https://thebeverlyhillsestates.com/listing/1309-davies-dr/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/02/21070242/01_1309DaviesDr007-1024x694.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "3405 Fryman Rd",
+      "city": "Studio City, California 91604",
+      "price_text": "$29,995,000",
+      "price_value": 29995000,
+      "represented": null,
+      "beds": 7,
+      "baths": 11,
+      "sqft": 17627,
+      "source_url": "https://thebeverlyhillsestates.com/listing/3405-fryman-rd/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/04/25045517/59_3405FrymanRoad145-1024x682.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -937,21 +937,6 @@
     },
     {
       "status": "active",
-      "address": "610 Arkell Drive",
-      "city": "Beverly Hills, California 90210",
-      "price_text": "$28,500,000",
-      "price_value": 28500000,
-      "represented": null,
-      "beds": 5,
-      "baths": 6,
-      "sqft": 8602,
-      "source_url": "https://thebeverlyhillsestates.com/listing/610-arkell-dr/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/01/29045741/01_610ArkellDrive004-1024x767.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "4217 Avenue Del Mar",
       "city": "Carpinteria, California 93013, United States",
       "price_text": "$28,500,000",
@@ -962,6 +947,21 @@
       "sqft": 7954,
       "source_url": "https://thebeverlyhillsestates.com/listing/4217-avenue-del-mar/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/06/25063537/43_4217-Avenue-Del-Mar-Eric-Haskell-cAndrewBramasco-112-1024x682.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "610 Arkell Drive",
+      "city": "Beverly Hills, California 90210",
+      "price_text": "$28,500,000",
+      "price_value": 28500000,
+      "represented": null,
+      "beds": 5,
+      "baths": 6,
+      "sqft": 8602,
+      "source_url": "https://thebeverlyhillsestates.com/listing/610-arkell-dr/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/01/29045741/01_610ArkellDrive004-1024x767.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -1217,21 +1217,6 @@
       "sqft": 12709,
       "source_url": "https://thebeverlyhillsestates.com/listing/565-evelyn-pl/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2025/04/24025133/0077-1-1024x683.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
-      "address": "904 N Beverly Dr",
-      "city": "Beverly Hills, California 90210, United States",
-      "price_text": "$22,950,000",
-      "price_value": 22950000,
-      "represented": null,
-      "beds": 6,
-      "baths": 8,
-      "sqft": 7032,
-      "source_url": "https://thebeverlyhillsestates.com/listing/904-n-beverly-dr/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/06/26054850/Pool-Sunset-4-1024x683.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
