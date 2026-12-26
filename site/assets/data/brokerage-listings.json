@@ -1,6 +1,6 @@
 {
   "source": "https://thebeverlyhillsestates.com/properties/",
-  "generated_at": "2026-12-25T22:54:10.213981+00:00",
+  "generated_at": "2026-12-26T05:52:12.486890+00:00",
   "counts": {
     "active": 85
   },
@@ -97,21 +97,6 @@
     },
     {
       "status": "active",
-      "address": "9904 Kip Dr",
-      "city": "Beverly Hills, California 90210",
-      "price_text": "$88,000,000",
-      "price_value": 88000000,
-      "represented": null,
-      "beds": 10,
-      "baths": 22,
-      "sqft": 24757,
-      "source_url": "https://thebeverlyhillsestates.com/listing/9904-kip-dr/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2023/05/9904-Kip-Dr-1-1024x682.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "26848 Pacific Coast Hwy",
       "city": "Malibu, California 90265, United States",
       "price_text": "$88,000,000",
@@ -122,6 +107,21 @@
       "sqft": 15430,
       "source_url": "https://thebeverlyhillsestates.com/listing/26848-pacific-coast-hwy/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/06/11051940/01_26848-PCH-Aug-21-HighRes-Mike-Kelley-50-1024x622.jpg",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "9904 Kip Dr",
+      "city": "Beverly Hills, California 90210",
+      "price_text": "$88,000,000",
+      "price_value": 88000000,
+      "represented": null,
+      "beds": 10,
+      "baths": 22,
+      "sqft": 24757,
+      "source_url": "https://thebeverlyhillsestates.com/listing/9904-kip-dr/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2023/05/9904-Kip-Dr-1-1024x682.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     },
@@ -1252,21 +1252,6 @@
     },
     {
       "status": "active",
-      "address": "26122 Pacific Coast Hwy",
-      "city": "Malibu, California 90265, United States",
-      "price_text": "$19,995,000",
-      "price_value": 19995000,
-      "represented": null,
-      "beds": 5,
-      "baths": 6,
-      "sqft": 4608,
-      "source_url": "https://thebeverlyhillsestates.com/listing/26122-pacific-coast-hwy/",
-      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/05/14065511/5-DSC01304-1-1024x683.jpg",
-      "agent": null,
-      "brokerage": "The Beverly Hills Estates"
-    },
-    {
-      "status": "active",
       "address": "5170 W 2nd St",
       "city": "Los Angeles, California, United States",
       "price_text": "$19,995,000",
@@ -1277,6 +1262,21 @@
       "sqft": 7620,
       "source_url": "https://thebeverlyhillsestates.com/listing/5170-w-2nd-st/",
       "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2026/10/26183018/703D60E5-F3BB-4389-8CC4-CC5C1C79969F-1024x683.png",
+      "agent": null,
+      "brokerage": "The Beverly Hills Estates"
+    },
+    {
+      "status": "active",
+      "address": "21614  Pacific Coast Hwy",
+      "city": "Malibu, California 90265",
+      "price_text": "$19,995,000",
+      "price_value": 19995000,
+      "represented": null,
+      "beds": 4,
+      "baths": 7,
+      "sqft": 5131,
+      "source_url": "https://thebeverlyhillsestates.com/listing/21614-pacific-coast-hwy/",
+      "image_url": "https://cdn.agentimagehosting.com/6MWI5x4TE3bF7lCmWBeiJ/2023/05/21614-pacific-coast-hwy01-1024x682.jpg",
       "agent": null,
       "brokerage": "The Beverly Hills Estates"
     }
